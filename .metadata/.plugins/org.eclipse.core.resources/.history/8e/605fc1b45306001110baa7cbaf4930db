@@ -1,0 +1,13 @@
+package spring2;
+
+public class Driver {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ApplicationContext context= new ClassPathXmlApplicationContext("config.xml");
+		Student s=(Student)context.getBean("mystudent");
+		System.out.println(s.getId());
+		s.laptop().games();
+	}
+
+}

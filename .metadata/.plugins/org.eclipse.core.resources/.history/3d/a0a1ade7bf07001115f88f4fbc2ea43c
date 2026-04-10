@@ -1,0 +1,6 @@
+package spring4;
+@Configuration
+@ComponentScan(basePackages="spring4")
+public class myConfig {
+
+}

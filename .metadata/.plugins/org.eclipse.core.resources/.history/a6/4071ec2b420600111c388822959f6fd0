@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/context
+            http://www.springframework.org/schema/context/spring-context-3.0.xsd">
+
+
+	<bean id="mymobile" class="spring1.Mobile"></bean>
+	<bean id="myperson" class="spring1.Person">
+	<property name="mobile" ref="mymobile"></property>
+	</bean>
+	
+	<bean id="mystudent" class="spring1.Student">
+	<property name="sid" value="101"></property>
+	<property name="name" value="priya"></property>
+	<property name="sub">
+	<list>
+	<value> Core java</value>
+	<value> SQL</value>
+	<value> devops</value>
+	</list>
+	</property>
+	</bean>
+	
+	
+	<bean id="course1" class="spring1.Course">
+	<property name="courseName" value="java"></property>
+	</bean>
+	
+	<bean id="course2" class="spring1.Course">
+	<property name="courseName" value="sql"></property>
+	</bean>
+	<bean id="mystudent1" class="spring1.Student1">
+	<property name="course">
+	<set> 
+	<ref bean="course1"></ref>
+	<ref bean="course2"></ref>
+	</set></property></bean>
+	
+	<bean id="myshop" class="">
+	<property name="name" value="Zudio"></property>
+	<property name="product">
+	<map>
+	<entry key="sandals" value="300"></entry>
+	<entry key="tshirts" value="350"></entry>
+	<entry key="perfume" value="200"></entry>
+	<entry key="lipstick" value="399"></entry>
+	</map></property></bean>
+</beans>
+
+

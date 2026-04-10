@@ -1,0 +1,21 @@
+package company;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class InsertData {
+
+	public static void main(String[] args) {
+		static String url="jdbc:postgresql://localhost:5432/ty?user=postgres&password=root";
+		try {
+			Class.forName("org.postgresql.Driver");
+			Connection connection=DriverManager.getConnection(url);
+			System.out.println(connection);
+		}
+		catch(Exception e) {
+			e.printStackTrace();
+		}
+
+	}
+
+}

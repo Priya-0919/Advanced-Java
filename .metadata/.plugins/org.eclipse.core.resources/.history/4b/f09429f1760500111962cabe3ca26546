@@ -1,0 +1,7 @@
+package spring1;
+
+public class Student {
+	public static void sayHello() {
+		System.out.println("Hello");
+	}
+}

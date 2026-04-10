@@ -1,0 +1,10 @@
+package spring3;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+
+@Component("mytest")
+public class Test {
+	@Autowired
+	Animal animal;
+}

@@ -1,0 +1,7 @@
+package spring2;
+
+public class Student {
+	private int id;
+	private Laptop laptop;
+
+}
